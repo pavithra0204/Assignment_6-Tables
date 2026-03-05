@@ -1,0 +1,100 @@
+<!DOCTYPE html> 
+<html> 
+    <head> 
+        <title>Calender Sheet</title> 
+        <meta name="Calendar" content="Week Days"/> 
+        <style> 
+            table{ 
+                font-family: Arial, Helvetica, sans-serif; 
+                border: 1px solid rgb(15, 14, 14);
+                width:50%; 
+                border-collapse: collapse; 
+            } 
+ 
+             caption{ 
+                font-size: 30px; 
+                font-weight: 10px; 
+                background-color: rgb(113, 67, 68); 
+                color: wheat;
+             }
+                
+ 
+            td, th{ 
+                border: 1px solid rgb(79, 122, 168); 
+                text-align: left; 
+                padding:8px; 
+            } 
+ 
+            tr:nth-child(even){ 
+                background-color: rgb(78, 111, 119); 
+            } 
+ 
+            .colSpan{ 
+                background-color: rgb(76, 63, 73); 
+            } 
+ 
+            .colRight{ 
+                background-color: lightcyan; 
+            } 
+            </style>
+    </head>
+    <body>
+        <table>
+            <caption>Employee Details</caption>
+
+            <colgroup>
+            <col span="2" class="colSpan">Personal Info</col>
+            <col class="colRight">
+            </colgroup>
+
+            <tr>
+                <th>Employee Nmae</th>
+                <th>Department</th>
+                <th>Location</th>
+                <th>Experience</th>
+                <th>Salary</th>
+            </tr>
+
+            <tr>
+                <td>Pavithra</td>
+                <td>Java Developer</td>
+                <td>Chennai</td>
+                <td>3 years</td>
+                <td>5 LPA</td>
+            </tr>
+            <tr>
+                <td>Meena</td>
+                <td>Python Developer</td>
+                <td>Bangalore</td>
+                <td>2 years</td>
+                <td>4 LPA</td>
+            </tr>
+
+            <tr>
+                <td>Karthick</td>
+                <td>React Developer</td>
+                <td>Hyderabad</td>
+                <td>4 years</td>
+                <td>6 LPA</td>
+            </tr>
+
+            <tr>
+                <td>ram</td>
+                <td>cloud Computing</td>
+                <td>pune</td>
+                <td>fresher</td>
+                <td>3 LPA</td>
+            </tr>
+            <tr>
+                <td>kavitha</td>
+                <td>sql Developer</td>
+                <td>Chennai</td>
+                <td>2 years</td>
+                <td>4 LPA</td>
+            </tr>
+            </table>
+
+
+    </body>
+
+

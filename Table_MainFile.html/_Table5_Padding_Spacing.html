@@ -1,0 +1,72 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+  <meta charset="UTF-8"> 
+  <title>Table Padding and Spacing</title> 
+  <style> 
+    /* Table with spacing between cells */ 
+    table.withSpacing { 
+      border-collapse: separate;  /* keep spacing visible */ 
+      border-spacing: 15px;       /* space between cells */ 
+      width: 60%; 
+      margin: 20px auto; 
+    } 
+ 
+    /* Table with collapsed borders (no spacing between cells) */ 
+    table.noSpacing { 
+      border-collapse: collapse;  /* remove spacing between cells */ 
+      width: 50%; 
+      margin: 20px auto; 
+    } 
+    
+ 
+    th, td { 
+      border: 1px solid black; 
+      padding: 20px;              /* space inside cells */ 
+      text-align: center; 
+      background-color: #f9f9f9; 
+    } 
+ 
+    th { 
+      background-color: lightblue; 
+    } 
+  </style> 
+</head> 
+<body> 
+ 
+  <h2 style="text-align:center;">Table with Border Spacing</h2> 
+  <table class="withSpacing"> 
+    <tr> 
+      <th>Header 1</th> 
+      <th>Header 2</th> 
+    </tr> 
+    <tr> 
+      <td>ram</td>
+      <td>sql</td>
+    </tr> 
+    <tr>
+      <td>john</td>
+      <td>html</td>
+    </tr>
+  </table> 
+ 
+  <h2 style="text-align:center;">Table with Collapsed Borders</h2> 
+  <table class="noSpacing"> 
+    <tr> 
+      <th>Header 1</th> 
+ 
+      <th>Header 2</th> 
+    </tr> 
+    <tr> 
+      <td>raju</td> 
+      <td>css</td> 
+    </tr>
+    <tr>
+        <td>john</td>
+        <td>html</td>
+    </tr>
+  </table> 
+ 
+</body> 
+ 
+ 
